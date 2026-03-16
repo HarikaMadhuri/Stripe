@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stripe Style Website</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#f6f9fc;
+  color:#0a2540;
+}
+
+/* NAVBAR */
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 80px;
+  background:white;
+  position:sticky;
+  top:0;
+}
+
+nav h1{
+  color:#635bff;
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+  gap:25px;
+}
+
+nav a{
+  text-decoration:none;
+  color:#0a2540;
+  font-weight:500;
+}
+
+.btn{
+  background:#635bff;
+  color:white;
+  padding:10px 20px;
+  border-radius:6px;
+}
+
+/* HERO */
+
+.hero{
+  height:80vh;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 80px;
+
+  background: linear-gradient(120deg,#635bff,#80e9ff);
+  color:white;
+}
+
+.hero-text{
+  max-width:500px;
+}
+
+.hero h2{
+  font-size:48px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  margin-bottom:25px;
+  line-height:1.6;
+}
+
+.hero-buttons a{
+  margin-right:15px;
+  padding:12px 24px;
+  border-radius:6px;
+  text-decoration:none;
+}
+
+.primary{
+  background:white;
+  color:#635bff;
+}
+
+.secondary{
+  border:1px solid white;
+  color:white;
+}
+
+/* FEATURES */
+
+.features{
+  padding:80px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+
+.card{
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.card h3{
+  margin-bottom:10px;
+}
+
+/* CTA */
+
+.cta{
+  text-align:center;
+  padding:80px;
+  background:#0a2540;
+  color:white;
+}
+
+.cta a{
+  display:inline-block;
+  margin-top:20px;
+  background:#635bff;
+  padding:12px 25px;
+  border-radius:6px;
+  text-decoration:none;
+  color:white;
+}
+
+/* FOOTER */
+
+footer{
+  text-align:center;
+  padding:30px;
+  background:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h1>StripeClone</h1>
+
+<ul>
+<li><a href="#">Products</a></li>
+<li><a href="#">Solutions</a></li>
+<li><a href="#">Developers</a></li>
+<li><a href="#">Pricing</a></li>
+</ul>
+
+<a class="btn" href="#">Sign in</a>
+</nav>
+
+
+<section class="hero">
+
+<div class="hero-text">
+<h2>Financial infrastructure for the internet</h2>
+<p>Millions of businesses use our platform to accept payments,
+grow revenue and launch new financial services.</p>
+
+<div class="hero-buttons">
+<a class="primary" href="#">Start now</a>
+<a class="secondary" href="#">Contact sales</a>
+</div>
+</div>
+
+</section>
+
+
+<section class="features">
+
+<div class="card">
+<h3>Payments</h3>
+<p>Accept payments globally with secure APIs and fast integration.</p>
+</div>
+
+<div class="card">
+<h3>Billing</h3>
+<p>Automate subscriptions, invoicing and recurring payments.</p>
+</div>
+
+<div class="card">
+<h3>Connect</h3>
+<p>Build marketplaces and manage payouts to users worldwide.</p>
+</div>
+
+</section>
+
+
+<section class="cta">
+<h2>Start building today</h2>
+<p>Join thousands of developers building with our APIs.</p>
+
+<a href="#">Create account</a>
+</section>
+
+
+<footer>
+<p>© 2026 Stripe Style Demo</p>
+</footer>
+
+</body>
+</html>
